@@ -6,6 +6,8 @@ Homebrew tap for [rexipe](https://github.com/wayjam/rexipe).
 brew install wayjam/tap/rexipe
 ```
 
+`wayjam/rexipe` has no GitHub release yet. The formula URLs point at `v0.1.0`, and the current checksums are placeholders until the first release writes `SHA256SUMS`. After that release, `brew install wayjam/tap/rexipe` installs the published binary.
+
 The formula installs the GitHub release binary for the current platform:
 
 | Platform | Asset |
