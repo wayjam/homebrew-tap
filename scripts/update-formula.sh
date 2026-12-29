@@ -60,22 +60,22 @@ class Rexipe < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/wayjam/rexipe/releases/download/v#{version}/rexipe-aarch64-apple-darwin"
+      url "https://github.com/wayjam/rexipe/releases/download/v$version/rexipe-aarch64-apple-darwin"
       sha256 "$macos_arm"
     end
     on_intel do
-      url "https://github.com/wayjam/rexipe/releases/download/v#{version}/rexipe-x86_64-apple-darwin"
+      url "https://github.com/wayjam/rexipe/releases/download/v$version/rexipe-x86_64-apple-darwin"
       sha256 "$macos_intel"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/wayjam/rexipe/releases/download/v#{version}/rexipe-aarch64-unknown-linux-musl"
+      url "https://github.com/wayjam/rexipe/releases/download/v$version/rexipe-aarch64-unknown-linux-musl"
       sha256 "$linux_arm"
     end
     on_intel do
-      url "https://github.com/wayjam/rexipe/releases/download/v#{version}/rexipe-x86_64-unknown-linux-musl"
+      url "https://github.com/wayjam/rexipe/releases/download/v$version/rexipe-x86_64-unknown-linux-musl"
       sha256 "$linux_intel"
     end
   end

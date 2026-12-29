@@ -13,22 +13,22 @@ class Rexipe < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/wayjam/rexipe/releases/download/v#{version}/rexipe-aarch64-apple-darwin"
+      url "https://github.com/wayjam/rexipe/releases/download/v0.1.0/rexipe-aarch64-apple-darwin"
       sha256 "230d27760842c1f457fa6b57c6cd7431e932657e6041645b2587589450ee60f2"
     end
     on_intel do
-      url "https://github.com/wayjam/rexipe/releases/download/v#{version}/rexipe-x86_64-apple-darwin"
+      url "https://github.com/wayjam/rexipe/releases/download/v0.1.0/rexipe-x86_64-apple-darwin"
       sha256 "230d27760842c1f457fa6b57c6cd7431e932657e6041645b2587589450ee60f2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/wayjam/rexipe/releases/download/v#{version}/rexipe-aarch64-unknown-linux-musl"
+      url "https://github.com/wayjam/rexipe/releases/download/v0.1.0/rexipe-aarch64-unknown-linux-musl"
       sha256 "230d27760842c1f457fa6b57c6cd7431e932657e6041645b2587589450ee60f2"
     end
     on_intel do
-      url "https://github.com/wayjam/rexipe/releases/download/v#{version}/rexipe-x86_64-unknown-linux-musl"
+      url "https://github.com/wayjam/rexipe/releases/download/v0.1.0/rexipe-x86_64-unknown-linux-musl"
       sha256 "230d27760842c1f457fa6b57c6cd7431e932657e6041645b2587589450ee60f2"
     end
   end
