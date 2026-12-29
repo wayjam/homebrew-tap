@@ -48,7 +48,6 @@ cat > "$formula" <<EOF
 class Rexipe < Formula
   desc "Explicit plugin manager for Rex"
   homepage "https://github.com/wayjam/rexipe"
-  version "$version"
   license "MIT"
 
   livecheck do
