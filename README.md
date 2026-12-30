@@ -1,14 +1,26 @@
 # homebrew-tap
 
-Homebrew tap for [rexipe](https://github.com/wayjam/rexipe).
+WayJam's personal Homebrew tap.
+
+```sh
+brew tap wayjam/tap
+```
+
+## Software
+
+| Formula | Description | Install |
+| --- | --- | --- |
+| [rexipe](https://github.com/wayjam/rexipe) | Explicit plugin manager for Rex | `brew install wayjam/tap/rexipe` |
+
+## rexipe
 
 ```sh
 brew install wayjam/tap/rexipe
+brew upgrade rexipe
+brew uninstall rexipe
 ```
 
-`wayjam/rexipe` has no GitHub release yet. The formula URLs point at `v0.1.0`, and the current checksums are placeholders until the first release writes `SHA256SUMS`. After that release, `brew install wayjam/tap/rexipe` installs the published binary.
-
-The formula installs the GitHub release binary for the current platform:
+The formula installs the GitHub release binary for the current platform and depends on Git and curl.
 
 | Platform | Asset |
 | --- | --- |
@@ -17,16 +29,9 @@ The formula installs the GitHub release binary for the current platform:
 | Linux ARM64 | `rexipe-aarch64-unknown-linux-musl` |
 | Linux x86_64 | `rexipe-x86_64-unknown-linux-musl` |
 
-Upgrade and remove with Homebrew:
+## Maintaining this tap
 
-```sh
-brew upgrade rexipe
-brew uninstall rexipe
-```
-
-## Updating the formula
-
-After a rexipe release publishes `SHA256SUMS`:
+Each formula lives in `Formula/`. After a rexipe release publishes `SHA256SUMS`:
 
 ```sh
 sh scripts/update-formula.sh 0.1.0 SHA256SUMS
